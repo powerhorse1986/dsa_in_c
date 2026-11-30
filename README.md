@@ -13,9 +13,9 @@ Where it helps, APIs are modeled on Java's collections (`ArrayList`, `LinkedList
 - [x] **Dynamic array (ArrayList)**: geometric growth, insert/remove with shifting, `reserve` / `shrink_to_fit`
 - [x] **Doubly linked list**: head and tail pointers, O(1) at both ends, in-place reverse
 - [x] **Queue (FIFO)**: circular buffer, O(1) enqueue/dequeue, unwrapping copy on growth
-- [ ] Stack (LIFO)
+- [x] **Stack (LIFO)**
 - [ ] Deque (double-ended queue)
-- [ ] Singly linked list
+- [x] **Singly linked list**
 
 ### Hashing
 
